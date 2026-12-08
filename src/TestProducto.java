@@ -5,7 +5,7 @@ public class TestProducto {
     public static void main(String[] args) {
 
         // Creamos un electrónico y un alimento
-        Electronico tele = new Electronico("Televisor", 300, 2, 24);
+        Electronico tele = new Electronico("Televisor", 400, 2, 24);
         Alimento yogur = new Alimento("Yogur", 0.5, 10, LocalDate.of(2026, 12, 31));
 
         tele.mostrarInformacion();
